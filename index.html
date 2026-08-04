@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign In</title>
+
+    <link rel="stylesheet" href="style1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+
+
+<h1 id="signin">SIGN IN</h1>
+
+<form id="loginForm" class="signgroup">
+
+    <!-- Fullname -->
+    <div class="form-group">
+        <label for="username">Fullname:</label>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            maxlength="50"
+            placeholder="Enter your Fullname"
+            required>
+    </div>
+
+    <!-- Password -->
+    <div class="form-group">
+        <label for="password">Password:</label>
+
+        <div class="password-container">
+
+            <input
+                type="password"
+                id="password"
+                name="password"
+                minlength="8"
+                maxlength="25"
+                placeholder="Min 8 characters"
+                required>
+
+            <label class="checkbox-container">
+                <input
+                    type="checkbox"
+                    id="showPassword"
+                    class="showPassword">
+
+                
+            </label>
+
+        </div>
+    </div>
+
+    <!-- Error Message -->
+    <p id="error"></p>
+
+    <!-- Button -->
+    <button type="submit" id="submit1">
+        Sign In
+    </button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
